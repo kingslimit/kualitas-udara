@@ -1,0 +1,90 @@
+location_id,name,city,city_source,locality,provider,owner,timezone,lat,lon,licenses,datetime_first,datetime_last,sensor_co,sensor_no2,sensor_o3,sensor_pm25,sensor_so2
+17,"R K Puram, Delhi - DPCC",Delhi,nama,,CPCB,Delhi Pollution Control Committee,Asia/Kolkata,28.563262,77.186937,,2016-02-05,2026-12-03,392,12234784,12234785,35,393
+50,"Punjabi Bagh, Delhi - DPCC",Delhi,nama,,CPCB,Delhi Pollution Control Committee,Asia/Kolkata,28.674045,77.131023,,2016-02-05,2026-12-03,12234791,12234793,71,12234796,397
+235,"Anand Vihar, New Delhi - DPCC",Delhi,nama,,CPCB,Delhi Pollution Control Committee,Asia/Kolkata,28.646835,77.316032,,2016-02-05,2026-12-03,385,382,12235608,12235610,12235612
+301,"Vikas Sadan, Gurugram - HSPCB",Gurugram,nama,,CPCB,Haryana State Pollution Control Board,Asia/Kolkata,28.4501238,77.0263051,,2016-03-25,2026-12-03,14258983,5409,14258986,14258988,14258990
+407,"Zoo Park, Hyderabad - TSPCB",Hyderabad,nama,,CPCB,Telangana State Pollution Control Board,Asia/Kolkata,17.349694,78.451437,,2016-03-21,2026-12-03,12235578,712,711,714,12235585
+860,"Sanjay Palace, Agra - UPPCB",Agra,nama,,CPCB,Uttar Pradesh Pollution Control Board,Asia/Kolkata,27.19865833,78.00598056,,2016-03-22,2026-12-03,12235657,15024,12235660,12235662,12235664
+2583,"Sector-6, Panchkula - HSPCB",Panchkula,nama,,CPCB,Haryana State Pollution Control Board,Asia/Kolkata,30.7057778,76.8531805555555,,2016-03-21,2026-12-02,12328439,12328441,12328442,12328443,5345
+5542,"Civil Line, Jalandhar - PPCB",Jalandhar,nama,,CPCB,Punjab Pollution Control Board,Asia/Kolkata,31.321907,75.578914,,2018-03-09,2026-12-03,12235146,12235148,15150,15192,12235153
+5544,"Model Town, Patiala - PPCB",Patiala,nama,,CPCB,Punjab Pollution Control Board,Asia/Kolkata,30.349388,76.366642,,2018-03-09,2026-12-03,14874,12235139,14848,15243,14629
+5548,"BTM Layout, Bengaluru - CPCB",Bengaluru,nama,,CPCB,Central Pollution Control Board,Asia/Kolkata,12.9135218,77.5950804,,2018-03-09,2026-12-03,12235356,12235358,14658,12235361,12235363
+5551,"Golden Temple, Amritsar - PPCB",Amritsar,nama,,CPCB,Punjab Pollution Control Board,Asia/Kolkata,31.62,74.876512,,2018-03-09,2026-12-03,15062,12235440,14659,15088,15108
+5559,"Collectorate, Gaya - BSPCB",Gaya,nama,,CPCB,Bihar State Pollution Control Board,Asia/Kolkata,24.7955,84.9994,,2018-03-09,2026-12-03,12242115,14685,14744,12235352,14684
+5565,"MIDC Khutala, Chandrapur - MPCB",Chandrapur,nama,,CPCB,Maharashtra Pollution Control Board,Asia/Kolkata,19.9775302,79.2337086,,2018-03-09,2026-12-03,14766,12235553,12235554,14702,12235558
+5566,"Talcher Coalfields,Talcher - OSPCB",Talcher,nama,,CPCB,Odisha State Pollution Control Board,Asia/Kolkata,20.9360711,85.1707021,,2018-03-09,2026-12-03,12234952,12234954,14742,14743,14739
+5569,"Punjab Agricultural University, Ludhiana - PPCB",Ludhiana,nama,,CPCB,Punjab Pollution Control Board,Asia/Kolkata,30.9028,75.8086,,2018-03-09,2026-12-03,12235421,12235423,14715,14826,12235428
+5576,"Moti Doongri, Alwar - RSPCB",Alwar,nama,,CPCB,Rajasthan State Pollution Control Board,Asia/Kolkata,27.554793,76.611536,,2018-03-09,2026-12-03,15171,12234820,12234821,15131,14740
+5585,"Ashok Nagar, Udaipur - RSPCB",Udaipur,nama,,CPCB,Rajasthan State Pollution Control Board,Asia/Kolkata,24.5886166,73.6321397,,2018-03-09,2026-12-02,12234880,14768,12234883,12234885,14767
+5587,"Collectorate, Jodhpur - RSPCB",Jodhpur,nama,,CPCB,Rajasthan State Pollution Control Board,Asia/Kolkata,26.268249,73.0193853,,2018-03-09,2026-12-03,15211,15212,12234812,12234814,14774
+5590,"Ardhali Bazar, Varanasi - UPPCB",Varanasi,nama,,CPCB,Uttar Pradesh Pollution Control Board,Asia/Kolkata,25.3505986,82.9083074,,2018-03-09,2026-12-03,12235482,14788,14807,14799,14797
+5592,"Gangapur Road, Nashik - MPCB",Nashik,nama,,CPCB,Maharashtra Pollution Control Board,Asia/Kolkata,20.0073285,73.7762427,,2018-03-09,2026-12-03,14868,12235632,15265,12235635,14793
+5594,"Muzaffarpur Collectorate, Muzaffarpur - BSPCB",Muzaffarpur,nama,,CPCB,Bihar State Pollution Control Board,Asia/Kolkata,26.1209,85.3647,,2018-03-09,2026-12-03,15176,12235343,12235344,14803,12235347
+5599,"Bollaram Industrial Area, Hyderabad - TSPCB",Hyderabad,nama,,CPCB,Telangana State Pollution Control Board,Asia/Kolkata,17.540891,78.358528,,2018-03-09,2026-12-03,12235395,12235397,14843,15217,12235402
+5602,"Asansol Court Area, Asansol - WBPCB",Asansol,nama,,CPCB,West Bengal Pollution Control Board,Asia/Kolkata,23.685297,86.945968,,2018-03-09,2026-12-02,14822,14823,14828,12234984,12234986
+5603,"Sector-2 Industrial Area, Pithampur - MPPCB",Pithampur,nama,,CPCB,Madhya Pradesh Pollution Control Board,Asia/Kolkata,22.624758,75.675238,,2018-03-09,2026-12-03,14839,12234918,12234919,14891,12234923
+5608,"GM Office, Brajrajnagar - OSPCB",Brajrajnagar,nama,,CPCB,Odisha State Pollution Control Board,Asia/Kolkata,21.8004996,83.8396977,,2018-03-09,2026-12-03,15048,14987,12234964,12234966,12234968
+5609,"Anam Kala Kendram, Rajamahendravaram - APPCB",Rajamahendravaram,nama,,CPCB,Andhra Pradesh Pollution Control Board,Asia/Kolkata,16.9872867,81.7363176,,2018-03-09,2026-12-03,12234889,14871,12234892,12234894,14925
+5612,"Shastri Nagar, Jaipur - RSPCB",Jaipur,nama,,CPCB,Rajasthan State Pollution Control Board,Asia/Kolkata,26.9502929,75.730943,,2018-03-09,2026-12-03,14864,12234873,12234874,15005,15134
+5613,"ITO, New Delhi - CPCB",Delhi,nama,,CPCB,Central Pollution Control Board,Asia/Kolkata,28.628624,77.24106,,2018-03-09,2026-12-03,12234748,12234750,12234751,14878,12234754
+5614,"Padmapukur, Howrah - WBPCB",Howrah,nama,,CPCB,West Bengal Pollution Control Board,Asia/Kolkata,22.5687319,88.2797276,,2018-03-09,2026-12-03,14870,12234972,14876,12234975,12234977
+5619,"Vindhyachal STPS, Singrauli - MPPCB",Singrauli,nama,,CPCB,Madhya Pradesh Pollution Control Board,Asia/Kolkata,24.10897,82.64558,,2018-03-09,2026-12-03,14904,12234909,12234910,14914,14915
+5621,"Opp GPO Civil Lines, Nagpur - MPCB",Nagpur,nama,,CPCB,Maharashtra Pollution Control Board,Asia/Kolkata,21.152875,79.0517531,,2018-03-09,2026-12-03,14940,14927,12235624,12235626,12235628
+5622,"NSIT Dwarka, Delhi - CPCB",Delhi,nama,,CPCB,Central Pollution Control Board,Asia/Kolkata,28.60909,77.0325413,,2018-03-09,2026-12-03,12234739,14919,14920,12234744,12234746
+5623,"Central University, Hyderabad - TSPCB",Hyderabad,nama,,CPCB,Telangana State Pollution Control Board,Asia/Kolkata,17.460103,78.334361,,2018-03-09,2026-12-03,15193,12242118,15034,15178,15167
+5624,"IDA Pashamylaram, Hyderabad - TSPCB",Hyderabad,nama,,CPCB,Telangana State Pollution Control Board,Asia/Kolkata,17.5316895,78.218939,,2018-03-09,2026-12-03,15228,12235502,12235503,15213,12235507
+5625,"RIMT University, Mandi Gobindgarh - PPCB",Mandi Gobindgarh,nama,,CPCB,Punjab Pollution Control Board,Asia/Kolkata,30.649961,76.331442,,2018-03-09,2026-12-03,15101,15009,14992,14945,14932
+5626,"DTU, New Delhi - CPCB",Delhi,nama,,CPCB,Central Pollution Control Board,Asia/Kolkata,28.7500499,77.1112615,,2018-03-09,2026-12-03,12234755,12234757,12234758,14985,17766
+5628,"GVM Corporation, Visakhapatnam - APPCB",Visakhapatnam,nama,,CPCB,Andhra Pradesh Pollution Control Board,Asia/Kolkata,17.722682,83.308197,,2018-03-09,2026-12-03,12235455,12235457,12235458,14944,14939
+5630,"Shadipur, Delhi - CPCB",Delhi,nama,,CPCB,Central Pollution Control Board,Asia/Kolkata,28.6514781,77.1473105,,2018-03-09,2026-12-03,12234721,12234723,15011,12234726,14952
+5631,"Maninagar, Ahmedabad - GPCB",Ahmedabad,nama,,CPCB,Gujarat Pollution Control Board,Asia/Kolkata,23.002657,72.591912,,2018-03-09,2026-12-03,14996,14991,12235669,12235671,14963
+5632,"Sector-D Industrial Area, Mandideep - MPPCB",Mandideep,nama,,CPCB,Madhya Pradesh Pollution Control Board,Asia/Kolkata,23.10844,77.511428,,2018-03-09,2026-12-03,14965,12234927,14972,14995,15001
+5633,"Police Commissionerate, Jaipur - RSPCB",Jaipur,nama,,CPCB,Rajasthan State Pollution Control Board,Asia/Kolkata,26.9164092,75.7994901,,2018-03-09,2026-12-03,14982,12234802,14975,14971,12234807
+5635,"Adarsh Nagar, Jaipur - RSPCB",Jaipur,nama,,CPCB,Rajasthan State Pollution Control Board,Asia/Kolkata,26.902909,75.836858,,2018-03-09,2026-12-02,14988,12234847,15127,15195,15186
+5636,"Shrinath Puram, Kota - RSPCB",Kota,nama,,CPCB,Rajasthan State Pollution Control Board,Asia/Kolkata,25.14389,75.821256,,2018-03-09,2026-12-03,12234853,12234855,20047,12234858,12234860
+5638,"Indira Colony Vistar, Pali - RSPCB",Pali,nama,,CPCB,Rajasthan State Pollution Control Board,Asia/Kolkata,25.771061,73.340227,,2018-03-09,2026-12-03,15006,15018,12234865,12234867,12234869
+5642,"More Chowk Waluj, Aurangabad - MPCB",Aurangabad,nama,,CPCB,Maharashtra Pollution Control Board,Asia/Kolkata,19.8389439,75.244448,,2018-03-09,2026-12-03,15060,15090,12235389,15105,15020
+5645,"ICRISAT Patancheru, Hyderabad - TSPCB",Hyderabad,nama,,CPCB,Telangana State Pollution Control Board,Asia/Kolkata,17.5184,78.278777,,2018-03-10,2026-12-03,15037,15173,12235407,12235409,15233
+5646,"Plammoodu, Thiruvananthapuram - Kerala PCB",Thiruvananthapuram,nama,,CPCB,Kerala State Pollution Control Board,Asia/Kolkata,8.5149093,76.9435879,,2018-03-09,2026-12-02,12235413,15052,15050,15045,12235419
+5647,"Sanathnagar, Hyderabad - TSPCB",Hyderabad,nama,,CPCB,Telangana State Pollution Control Board,Asia/Kolkata,17.4559458,78.4332152,,2018-03-09,2026-12-03,12242125,15051,15058,12242129,15061
+5648,"Ward-32 Bapupara, Siliguri - WBPCB",Siliguri,nama,,CPCB,West Bengal Pollution Control Board,Asia/Kolkata,26.6883049,88.412668,,2018-03-09,2026-12-03,12234988,15070,12234991,15079,12234995
+5649,"Tirumala, Tirupati - APPCB",Tirupati,nama,,CPCB,Andhra Pradesh Pollution Control Board,Asia/Kolkata,13.67,79.35,,2018-03-09,2026-12-03,12235447,12235449,12235450,15251,15223
+5652,"IGSC Planetarium Complex, Patna - BSPCB",Patna,nama,,CPCB,Bihar State Pollution Control Board,Asia/Kolkata,25.5941,85.1376,,2018-03-09,2026-12-03,12235333,12235335,15086,12235337,15089
+5655,"Velachery Res. Area, Chennai - CPCB",Chennai,nama,,CPCB,Central Pollution Control Board,Asia/Kolkata,13.0052189,80.2398125,,2018-03-09,2026-12-03,15110,15117,12235529,12235531,15138
+5659,"Lalbagh, Lucknow - CPCB",Lucknow,nama,,CPCB,Central Pollution Control Board,Asia/Kolkata,26.8458805,80.9365541,,2018-03-09,2026-12-03,12235517,15149,12235520,15143,15142
+5662,"Nehru Nagar, Kanpur - UPPCB",Kanpur,nama,,CPCB,Uttar Pradesh Pollution Control Board,Asia/Kolkata,26.4703136,80.3229863,,2018-03-09,2026-12-03,15153,15155,12235511,12235513,12235515
+5665,"Vasundhara, Ghaziabad - UPPCB",Ghaziabad,nama,,CPCB,Uttar Pradesh Pollution Control Board,Asia/Kolkata,28.6603346,77.3572563,,2018-03-09,2026-12-03,12235155,12235157,15237,12235160,15240
+5667,"Bhopal Chauraha, Dewas - MPPCB",Dewas,nama,,CPCB,Madhya Pradesh Pollution Control Board,Asia/Kolkata,22.9682591,76.064118,,2018-03-09,2026-12-03,15256,12234936,15252,15244,15241
+6358,"Mandir Marg, New Delhi - DPCC",Delhi,nama,,CPCB,Delhi Pollution Control Committee,Asia/Kolkata,28.636429,77.201067,,2018-08-10,2026-12-03,17772,17773,17777,12234778,12234780
+6923,"New Mandi, Muzaffarnagar - UPPCB",Muzaffarnagar,nama,,CPCB,Uttar Pradesh Pollution Control Board,Asia/Kolkata,29.4723508,77.7194031,,2018-08-10,2026-12-03,19878,19880,19879,12235222,19882
+6929,"Major Dhyan Chand National Stadium, Delhi - DPCC",Delhi,nama,,CPCB,Delhi Pollution Control Committee,Asia/Kolkata,28.611281,77.237738,,2018-08-10,2026-12-03,12235042,12235044,12235045,12235047,12235049
+6931,"Dwarka-Sector 8, Delhi - DPCC",Delhi,nama,,CPCB,Delhi Pollution Control Committee,Asia/Kolkata,28.5710274,77.0719006,,2018-08-10,2026-12-03,12235015,19956,19954,12235020,12235022
+6932,"Alipur, Delhi - DPCC",Delhi,nama,,CPCB,Delhi Pollution Control Committee,Asia/Kolkata,28.815329,77.15301,,2018-12-15,2026-12-03,19939,19948,19950,19935,12235700
+6934,"Dr. Karni Singh Shooting Range, Delhi - DPCC",Delhi,nama,,CPCB,Delhi Pollution Control Committee,Asia/Kolkata,28.498571,77.26484,,2018-08-10,2026-12-03,12235006,19930,12235009,19919,19943
+6938,"Vivek Vihar, Delhi - DPCC",Delhi,nama,,CPCB,Delhi Pollution Control Committee,Asia/Kolkata,28.672342,77.31526,,2018-12-15,2026-12-03,12235128,19929,12235131,19934,12235135
+6940,"Kalal Majra, Khanna - PPCB",Khanna,nama,,CPCB,Punjab Pollution Control Board,Asia/Kolkata,30.736056,76.209694,,2018-04-19,2026-12-03,20124,12235175,19953,12235178,12235180
+6954,"Chikkaballapur Rural, Chikkaballapur - KSPCB",Chikkaballapur,nama,,CPCB,Karnataka State Pollution Control Board,Asia/Kolkata,13.428828,77.731418,,2018-08-10,2026-12-03,12235271,20233,20235,20253,12235278
+6955,"Lal Bahadur Shastri Nagar, Kalaburagi - KSPCB",Kalaburagi,nama,,CPCB,Karnataka State Pollution Control Board,Asia/Kolkata,17.321993,76.822628,,2018-08-14,2026-11-27,12235325,20185,12235328,12460304,20174
+6957,"Jawaharlal Nehru Stadium, Delhi - DPCC",Delhi,nama,,CPCB,Delhi Pollution Control Committee,Asia/Kolkata,28.58028,77.233829,,2018-08-10,2026-12-03,12235033,20017,20018,20020,20021
+6973,"Jayanagar 5th Block, Bengaluru - KSPCB",Bengaluru,nama,,CPCB,Karnataka State Pollution Control Board,Asia/Kolkata,12.920984,77.584908,,2018-08-10,2026-12-02,20173,20175,20155,12235267,20152
+6974,"Bapuji Nagar, Bengaluru - KSPCB",Bengaluru,nama,,CPCB,Karnataka State Pollution Control Board,Asia/Kolkata,12.951913,77.539784,,2018-08-10,2026-12-03,20153,20169,12235238,20165,12235242
+6975,"Silk Board, Bengaluru - KSPCB",Bengaluru,nama,,CPCB,Karnataka State Pollution Control Board,Asia/Kolkata,12.917348,77.622813,,2018-08-10,2026-12-03,12235280,20154,12235283,12235285,12235287
+6978,"Knowledge Park - III, Greater Noida - UPPCB",Greater Noida,nama,,CPCB,Uttar Pradesh Pollution Control Board,Asia/Kolkata,28.47272,77.482,,2018-08-10,2026-12-03,12235191,12235193,12235194,20209,12235198
+6983,"Hombegowda Nagar, Bengaluru - KSPCB",Bengaluru,nama,,CPCB,Karnataka State Pollution Control Board,Asia/Kolkata,12.938539,77.5901,,2018-08-10,2026-11-26,20195,20196,12235256,20199,20200
+6984,"Hebbal, Bengaluru - KSPCB",Bengaluru,nama,,CPCB,Karnataka State Pollution Control Board,Asia/Kolkata,13.029152,77.585901,,2018-08-10,2026-12-03,20224,20222,20221,12235249,12235251
+6985,"Yamunapuram, Bulandshahr - UPPCB",Bulandshahr,nama,,CPCB,Uttar Pradesh Pollution Control Board,Asia/Kolkata,28.406963,77.849831,,2018-08-10,2026-12-03,20220,12235202,12235203,12235205,20215
+8235,"Jahangirpuri, Delhi - DPCC",Delhi,nama,,CPCB,Delhi Pollution Control Committee,Asia/Kolkata,28.73282,77.170633,,2018-08-10,2026-12-03,12235024,23994,23995,23997,23998
+8239,"Okhla Phase-2, Delhi - DPCC",Delhi,nama,,CPCB,Delhi Pollution Control Committee,Asia/Kolkata,28.530785,77.271255,,2018-08-22,2026-12-03,12235069,24008,24012,12235074,24009
+8319,"Anand Vihar, Hapur - UPPCB",Hapur,nama,,CPCB,Uttar Pradesh Pollution Control Board,Asia/Kolkata,28.725645,77.749675,,2018-10-23,2026-12-02,24196,12235686,12235687,12235689,36523
+8365,"Nehru Nagar, Delhi - DPCC",Delhi,nama,,CPCB,Delhi Pollution Control Committee,Asia/Kolkata,28.56789,77.250515,,2018-08-10,2026-12-03,34799,12235080,12235081,12235083,35009
+8475,"Sonia Vihar, Delhi - DPCC",Delhi,nama,,CPCB,Delhi Pollution Control Committee,Asia/Kolkata,28.710508,77.249485,,2018-08-10,2026-12-03,24615,12235107,12235108,35050,35051
+8915,"Wazirpur, Delhi - DPCC",Delhi,nama,,CPCB,Delhi Pollution Control Committee,Asia/Kolkata,28.699793,77.165453,,2018-12-15,2026-12-03,34728,12235121,12235122,12235124,34729
+8917,"Ashok Vihar, Delhi - DPCC",Delhi,nama,,CPCB,Delhi Pollution Control Committee,Asia/Kolkata,28.695381,77.181665,,2018-12-15,2026-12-03,12234997,12234999,34782,12235002,34786
+10484,"Sri Aurobindo Marg, Delhi - DPCC",Delhi,nama,,CPCB,Delhi Pollution Control Committee,Asia/Kolkata,28.531346,77.190156,,2018-12-15,2026-12-03,12235307,34758,12235310,34772,12235314
+10485,"Narela, Delhi - DPCC",Delhi,nama,,CPCB,Delhi Pollution Control Committee,Asia/Kolkata,28.822836,77.101981,,2018-08-10,2026-12-03,34776,12235053,34792,12235056,12235058
+10486,"Mundka, Delhi - DPCC",Delhi,nama,,CPCB,Delhi Pollution Control Committee,Asia/Kolkata,28.684678,77.076574,,2018-12-15,2026-12-03,12235298,34764,12235301,12235303,12235305
+10488,"Najafgarh, Delhi - DPCC",Delhi,nama,,CPCB,Delhi Pollution Control Committee,Asia/Kolkata,28.570173,76.933762,,2018-12-15,2026-12-03,12235060,12235062,34777,34774,12235067
+10545,"Civil Lines, Ajmer - RSPCB",Ajmer,nama,,CPCB,Rajasthan State Pollution Control Board,Asia/Kolkata,26.470859,74.646594,,2018-04-16,2026-12-02,12234836,34994,34993,34991,12234843
+10633,"Victoria, Kolkata - WBPCB",Kolkata,nama,,CPCB,West Bengal Pollution Control Board,Asia/Kolkata,22.5448082,88.3403691,,2018-04-15,2026-12-03,35352,35353,35354,12235680,12235682
+10831,"Rohini, Delhi - DPCC",Delhi,nama,,CPCB,Delhi Pollution Control Committee,Asia/Kolkata,28.732528,77.11992,,2018-08-10,2026-12-03,36208,36209,36213,12235092,12235094
+10844,"Ghusuri, Howrah - WBPCB",Howrah,nama,,CPCB,West Bengal Pollution Control Board,Asia/Kolkata,22.611968,88.347422,,2018-05-11,2026-12-03,36361,36358,12235494,36270,36269

@@ -1,0 +1,42 @@
+services:
+  namenode:
+    image: bde2020/hadoop-namenode:2.0.0-hadoop3.2.1-java8
+    container_name: namenode
+    environment:
+      - CLUSTER_NAME=bigdata
+      - CORE_CONF_fs_defaultFS=hdfs://namenode:9000
+      - HDFS_CONF_dfs_replication=1
+    ports:
+      - "9870:9870"
+      - "9000:9000"
+    volumes:
+      - nn:/hadoop/dfs/name
+      - ./data_nyc:/data
+
+  datanode:
+    image: bde2020/hadoop-datanode:2.0.0-hadoop3.2.1-java8
+    container_name: datanode
+    environment:
+      - CORE_CONF_fs_defaultFS=hdfs://namenode:9000
+      - HDFS_CONF_dfs_replication=1
+    depends_on:
+      - namenode
+    volumes:
+      - dn:/hadoop/dfs/data
+
+  spark:
+    image: apache/spark:3.5.1-python3
+    container_name: spark
+    user: root
+    command: sleep infinity
+    depends_on:
+      - namenode
+    ports:
+      - "4040:4040"
+    volumes:
+      - ./scripts:/scripts
+      - ./data_nyc:/data
+
+volumes:
+  nn:
+  dn:

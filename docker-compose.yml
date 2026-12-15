@@ -11,7 +11,7 @@ services:
       - "9000:9000"
     volumes:
       - nn:/hadoop/dfs/name
-      - ./data_nyc:/data
+      - ./data_in:/data
 
   datanode:
     image: bde2020/hadoop-datanode:2.0.0-hadoop3.2.1-java8
@@ -35,7 +35,7 @@ services:
       - "4040:4040"
     volumes:
       - ./scripts:/scripts
-      - ./data_nyc:/data
+      - ./data_in:/data
 
 volumes:
   nn:

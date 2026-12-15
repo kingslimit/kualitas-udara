@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.env
+*.key
+
+# cache hasil unduhan OpenAQ
+data_in/.*
+
+# output Spark lokal (kalau ada)
+lokal/
+metastore_db/
+derby.log

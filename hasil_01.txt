@@ -1,0 +1,98 @@
+26/12/15 07:16:26 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+=== 1. DATA MENTAH ===
+root
+ |-- location_id: long (nullable = true)
+ |-- sensor_id: long (nullable = true)
+ |-- parameter: string (nullable = true)
+ |-- units: string (nullable = true)
+ |-- date_local: string (nullable = true)
+ |-- datetime_utc: string (nullable = true)
+ |-- datetime_local: string (nullable = true)
+ |-- value: double (nullable = true)
+ |-- percent_coverage: double (nullable = true)
+ |-- observed_count: integer (nullable = true)
+ |-- expected_count: integer (nullable = true)
+
+Baris mentah: 258884
+Nilai kosong per kolom:
++-----------+---------+---------+-----+----------+------------+--------------+-----+----------------+--------------+--------------+
+|location_id|sensor_id|parameter|units|date_local|datetime_utc|datetime_local|value|percent_coverage|observed_count|expected_count|
++-----------+---------+---------+-----+----------+------------+--------------+-----+----------------+--------------+--------------+
+|0          |0        |0        |0    |0         |0           |0             |0    |0               |0             |0             |
++-----------+---------+---------+-----+----------+------------+--------------+-----+----------------+--------------+--------------+
+
+Baris duplikat (lokasi, sensor, tanggal): 0
+Dibuang (negatif / di luar batas wajar): 82
+Dibuang (coverage < 50%): 45627
+Baris long bersih: 213175  (dari 258884 mentah)
+Baris stasiun-hari (wide): 84448
+=== 2. HASIL AKHIR ===
+Baris model (stasiun-hari): 27146
+Jumlah stasiun: 57 | jumlah kota: 35
+root
+ |-- location_id: long (nullable = true)
+ |-- name: string (nullable = true)
+ |-- city: string (nullable = true)
+ |-- provider: string (nullable = true)
+ |-- owner: string (nullable = true)
+ |-- lat: double (nullable = true)
+ |-- lon: double (nullable = true)
+ |-- tanggal: date (nullable = true)
+ |-- tahun: integer (nullable = true)
+ |-- bulan: integer (nullable = true)
+ |-- hari: integer (nullable = true)
+ |-- pm25: double (nullable = true)
+ |-- no2: double (nullable = true)
+ |-- o3: double (nullable = true)
+ |-- so2: double (nullable = true)
+ |-- co: double (nullable = true)
+ |-- n_fitur: integer (nullable = false)
+ |-- aqi_pm25: integer (nullable = true)
+ |-- kategori: string (nullable = false)
+ |-- label: double (nullable = false)
+
++-----------+-----------------------------+-----+--------+---------------------------------+---------+---------+----------+-----+-----+----+-----+------------------+----+-----------------+------------------+-------+--------+-----------------------+-----+
+|location_id|name                         |city |provider|owner                            |lat      |lon      |tanggal   |tahun|bulan|hari|pm25 |no2               |o3  |so2              |co                |n_fitur|aqi_pm25|kategori               |label|
++-----------+-----------------------------+-----+--------+---------------------------------+---------+---------+----------+-----+-----+----+-----+------------------+----+-----------------+------------------+-------+--------+-----------------------+-----+
+|50         |Punjabi Bagh, Delhi - DPCC   |Delhi|CPCB    |Delhi Pollution Control Committee|28.674045|77.131023|2025-10-28|2025 |10   |3   |135.0|78.65922290388546 |NULL|NULL             |1.4320040899795503|2      |210     |Sangat Tidak Sehat     |1.0  |
+|50         |Punjabi Bagh, Delhi - DPCC   |Delhi|CPCB    |Delhi Pollution Control Committee|28.674045|77.131023|2025-03-22|2025 |3    |7   |82.7 |104.6280572597137 |NULL|NULL             |0.9153370143149285|2      |170     |Tidak Sehat            |1.0  |
+|50         |Punjabi Bagh, Delhi - DPCC   |Delhi|CPCB    |Delhi Pollution Control Committee|28.674045|77.131023|2025-05-20|2025 |5    |3   |75.6 |47.985889570552146|NULL|NULL             |1.0436445807770962|2      |165     |Tidak Sehat            |1.0  |
+|50         |Punjabi Bagh, Delhi - DPCC   |Delhi|CPCB    |Delhi Pollution Control Committee|28.674045|77.131023|2025-08-09|2025 |8    |7   |22.9 |57.959427402862985|NULL|NULL             |1.1570593047034765|2      |77      |Sedang                 |0.0  |
+|235        |Anand Vihar, New Delhi - DPCC|Delhi|CPCB    |Delhi Pollution Control Committee|28.646835|77.316032|2025-05-29|2025 |5    |5   |52.7 |NULL              |13.0|61.58057259713701|NULL              |2      |143     |Tidak Sehat u/ Sensitif|1.0  |
++-----------+-----------------------------+-----+--------+---------------------------------+---------+---------+----------+-----+-----+----+-----+------------------+----+-----------------+------------------+-------+--------+-----------------------+-----+
+only showing top 5 rows
+
+Sebaran label (0 layak, 1 tidak layak):
++-----+-----+
+|label|count|
++-----+-----+
+|  0.0|11019|
+|  1.0|16127|
++-----+-----+
+
+Sebaran kategori AQI:
++-----------------------+-----+
+|kategori               |count|
++-----------------------+-----+
+|Sedang                 |10143|
+|Tidak Sehat            |7244 |
+|Tidak Sehat u/ Sensitif|5986 |
+|Sangat Tidak Sehat     |1991 |
+|Berbahaya              |906  |
+|Baik                   |876  |
++-----------------------+-----+
+
+Baris per tahun:
++-----+-----+
+|tahun|count|
++-----+-----+
+| 2019| 4691|
+| 2020| 6454|
+| 2021| 3388|
+| 2022| 4268|
+| 2025| 8345|
++-----+-----+
+
+26/12/15 07:16:44 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+Scaling row group sizes to 95.00% for 8 writers
+Tersimpan -> hdfs://namenode:9000/user/king/airquality/clean_in

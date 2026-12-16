@@ -1,0 +1,96 @@
+26/12/15 07:35:48 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+Baris data bersih: 27146
+
+=== ANALISIS 1: Peringkat kota (rata-rata PM2.5 dan AQI), minimal 200 hari data ===
++----------------+-------+---------+---------+---------+--------+
+|kota            |stasiun|hari_data|rata_pm25|maks_pm25|rata_aqi|
++----------------+-------+---------+---------+---------+--------+
+|Delhi           |16     |6396     |102.3    |600.0    |183.0   |
+|Lucknow         |1      |738      |93.5     |428.0    |170.0   |
+|Ghaziabad       |1      |296      |84.9     |479.0    |161.0   |
+|Singrauli       |1      |694      |78.7     |250.0    |152.0   |
+|Howrah          |2      |1019     |71.4     |681.0    |142.0   |
+|Hapur           |1      |279      |71.2     |316.0    |142.0   |
+|Mandi Gobindgarh|1      |802      |70.5     |560.0    |145.0   |
+|Varanasi        |1      |743      |70.3     |340.0    |142.0   |
+|Bulandshahr     |1      |308      |64.5     |277.0    |137.0   |
+|Kota            |1      |309      |57.5     |176.0    |136.0   |
+|Pali            |1      |305      |57.1     |310.0    |139.0   |
+|Patna           |1      |214      |56.6     |138.0    |135.0   |
+|Agra            |1      |301      |54.0     |266.0    |120.0   |
+|Amritsar        |1      |779      |50.3     |762.0    |122.0   |
+|Ajmer           |1      |737      |48.6     |222.0    |124.0   |
++----------------+-------+---------+---------+---------+--------+
+only showing top 15 rows
+
+=== ANALISIS 2a: Pola musiman (rata-rata per bulan, semua tahun) ===
++-----+---------+---------+------------------+
+|bulan|hari_data|rata_pm25|persen_tidak_layak|
++-----+---------+---------+------------------+
+|1    |1849     |86.5     |81.3              |
+|2    |1337     |73.6     |83.4              |
+|3    |2094     |54.0     |68.8              |
+|4    |2204     |55.8     |65.8              |
+|5    |2172     |50.1     |60.1              |
+|6    |2081     |39.6     |46.8              |
+|7    |2834     |28.2     |23.7              |
+|8    |1804     |29.4     |24.3              |
+|9    |2725     |30.2     |28.6              |
+|10   |2917     |65.0     |67.3              |
+|11   |2582     |115.5    |85.6              |
+|12   |2547     |114.3    |89.6              |
++-----+---------+---------+------------------+
+
+=== ANALISIS 2b: Tren per tahun ===
++-----+---------+---------+------------------+
+|tahun|hari_data|rata_pm25|persen_tidak_layak|
++-----+---------+---------+------------------+
+|2019 |4691     |57.2     |51.4              |
+|2020 |6454     |55.0     |56.7              |
+|2021 |3388     |76.0     |69.2              |
+|2022 |4268     |51.2     |54.6              |
+|2025 |8345     |69.6     |64.5              |
++-----+---------+---------+------------------+
+
+=== ANALISIS 3a: Sebaran kategori AQI ===
+26/12/15 07:35:57 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/15 07:35:57 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/15 07:35:57 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/15 07:35:57 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/15 07:35:57 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/15 07:35:57 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/15 07:35:57 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
++-----------------------+-----+------+
+|kategori               |hari |persen|
++-----------------------+-----+------+
+|Sedang                 |10143|37.4  |
+|Tidak Sehat            |7244 |26.7  |
+|Tidak Sehat u/ Sensitif|5986 |22.1  |
+|Sangat Tidak Sehat     |1991 |7.3   |
+|Berbahaya              |906  |3.3   |
+|Baik                   |876  |3.2   |
++-----------------------+-----+------+
+
+=== ANALISIS 3b: 10 kota dengan persen hari 'tidak layak' tertinggi (minimal 200 hari) ===
++----------------+---------+----------------+------------------+
+|kota            |hari_data|hari_tidak_layak|persen_tidak_layak|
++----------------+---------+----------------+------------------+
+|Pali            |305      |262             |85.9              |
+|Delhi           |6396     |5074            |79.3              |
+|Lucknow         |738      |576             |78.0              |
+|Kota            |309      |239             |77.3              |
+|Patna           |214      |164             |76.6              |
+|Mandi Gobindgarh|802      |583             |72.7              |
+|Singrauli       |694      |499             |71.9              |
+|Ghaziabad       |296      |197             |66.6              |
+|Udaipur         |305      |200             |65.6              |
+|Ajmer           |737      |482             |65.4              |
++----------------+---------+----------------+------------------+
+only showing top 10 rows
+
+=== KORELASI dengan PM2.5 (baris yang kedua nilainya terisi) ===
+pm25 vs no2 : r = 0.538   (n = 14536)
+pm25 vs o3  : r = 0.059   (n = 16918)
+pm25 vs so2 : r = 0.152   (n = 18701)
+pm25 vs co  : r = 0.114   (n = 16674)
+Ringkasan per kota tersimpan -> hdfs://namenode:9000/user/king/airquality/hasil_kota

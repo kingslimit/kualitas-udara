@@ -1,0 +1,15 @@
+26/12/15 07:44:12 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+Spark 3.5.1 | master: local[*] | paralelisme: 12 | ulangan: 3
+26/12/15 07:44:28 WARN InstanceBuilder: Failed to load implementation from:dev.ludovic.netlib.blas.JNIBLAS
+Kota dengan data terbanyak: ['Delhi', 'Jaipur', 'Bengaluru', 'Hyderabad', 'Howrah']
+
+skenario                     baris  olah (dtk) latih (dtk)
+A. Subset nyata
+  1 kota (Delhi)              6396        0.24        6.03
+  5 kota teratas             12843        0.12        3.52
+  semua stasiun              27146        0.19        3.92
+B. Replikasi data (semua stasiun)
+  replikasi 1x               27146        0.31        3.76
+  replikasi 10x             271460        0.20        4.43
+  replikasi 50x            1357300        0.19        6.90
+  replikasi 100x           2714600        0.20       10.33

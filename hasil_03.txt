@@ -1,4 +1,4 @@
-26/12/15 07:40:34 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/12/16 04:34:07 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
 Data latih (2019-2022): 18801 | data uji (2025): 8345
 Sebaran label latih:
 +-----+-----+
@@ -17,15 +17,15 @@ Sebaran label uji:
 +-----+-----+
 
 BASELINE (selalu tebak kelas 1): accuracy uji = 0.6451
-26/12/15 07:40:46 WARN InstanceBuilder: Failed to load implementation from:dev.ludovic.netlib.blas.JNIBLAS
+26/12/16 04:34:21 WARN InstanceBuilder: Failed to load implementation from:dev.ludovic.netlib.blas.JNIBLAS
 
 === HASIL (data uji 2025) ===
 skenario                      reg     acc  prec_1   rec_1    f1_1     auc   detik
-gas saja                      0.1   0.617   0.724   0.655   0.688   0.676    13.5
-gas + bulan mentah 1-12       0.1   0.604   0.724   0.623   0.670   0.662     5.2
-gas + musim siklik           0.01   0.740   0.854   0.720   0.781   0.811     5.8
-gas + musim siklik            0.1   0.733   0.865   0.693   0.770   0.816     4.5
-gas + musim siklik            1.0   0.653   0.650   0.999   0.788   0.816     6.5
+gas saja                      0.1   0.617   0.724   0.655   0.688   0.676    18.6
+gas + bulan mentah 1-12       0.1   0.604   0.724   0.623   0.670   0.662     7.6
+gas + musim siklik           0.01   0.740   0.854   0.720   0.781   0.811     8.8
+gas + musim siklik            0.1   0.733   0.865   0.693   0.770   0.816     5.7
+gas + musim siklik            1.0   0.653   0.650   0.999   0.788   0.816     8.5
 Baseline accuracy (tebak mayoritas): 0.645
 
 === MODEL UTAMA (gas + musim siklik, regParam = 0.1) ===
